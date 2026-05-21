@@ -44,7 +44,7 @@ The dashboard also demonstrates how Tableau can transform raw emissions data int
 ## Project Files
 
 - `Book1.twbx` contains the Tableau packaged workbook
-- `DSEN610_Practicum_Report_SubmissionReady.docx` contains the written project report
+- `Final Report.docx` contains the written project report
 
 ## Author
 
